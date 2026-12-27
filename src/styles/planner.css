@@ -1,0 +1,223 @@
+.planner-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(290px, 1fr);
+  gap: var(--grid-gap);
+  align-items: start;
+}
+
+.planner-calendar-panel {
+  min-width: 0;
+}
+
+.planner-calendar-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.planner-calendar-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.planner-calendar-title h2 {
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.planner-nav-btns {
+  display: flex;
+  gap: 6px;
+}
+
+.calendar-scroll {
+  overflow-x: auto;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(92px, 1fr));
+  border-top: 1px solid var(--border-color);
+  border-left: 1px solid var(--border-color);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.calendar-weekday {
+  background: var(--bg-subtle);
+  padding: 9px 8px;
+  text-align: center;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  border-right: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.calendar-cell {
+  min-height: 98px;
+  padding: 7px;
+  border-right: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+  background: var(--bg-surface);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  transition: background-color 0.15s ease;
+}
+
+.calendar-cell:hover {
+  background: #faf9fe;
+}
+
+.calendar-cell--empty {
+  background: #fbfbfe;
+  cursor: default;
+}
+
+.calendar-cell--today {
+  background: #f3f0ff;
+}
+
+.calendar-cell__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.calendar-cell__day {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.calendar-cell--today .calendar-cell__day {
+  color: var(--accent-purple);
+  font-weight: 800;
+}
+
+.calendar-today-dot {
+  font-size: 0.65rem;
+  font-weight: 700;
+  background: var(--accent-purple);
+  color: #ffffff;
+  padding: 1px 6px;
+  border-radius: 999px;
+}
+
+.calendar-cell__sessions {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.calendar-session-chip {
+  background: var(--accent-purple-soft);
+  color: var(--accent-purple-dark);
+  border-radius: 6px;
+  padding: 3px 6px;
+  font-size: 0.7rem;
+  line-height: 1.25;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.calendar-session-chip--done {
+  background: var(--status-green-soft);
+  color: var(--status-green);
+  text-decoration: line-through;
+}
+
+.calendar-session-chip__time {
+  font-weight: 700;
+  margin-right: 4px;
+}
+
+.planner-side {
+  display: flex;
+  flex-direction: column;
+  gap: var(--grid-gap);
+}
+
+.planner-progress-metrics {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.planner-progress-metrics span {
+  display: block;
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.planner-progress-metrics strong {
+  font-size: 1.05rem;
+}
+
+.planner-progress-caption {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.planner-session-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.planner-session-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--bg-app);
+  border: 1px solid var(--border-color);
+}
+
+.planner-session-card__toggle {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  margin-top: 2px;
+}
+
+.planner-session-card__info {
+  flex: 1;
+  min-width: 0;
+}
+
+.planner-session-card__info strong {
+  display: block;
+  font-size: 0.88rem;
+}
+
+.planner-session-card__info span {
+  display: block;
+  font-size: 0.77rem;
+  color: var(--text-muted);
+}
+
+.planner-session-card__info p {
+  margin-top: 4px;
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 1120px) {
+  .planner-layout {
+    grid-template-columns: 1fr;
+  }
+}
