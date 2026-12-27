@@ -8,9 +8,10 @@
 [![Vite](https://img.shields.io/badge/Vite-8.4-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
 [![React Router](https://img.shields.io/badge/React_Router-v7-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white)](https://reactrouter.com/)
 [![Open Library API](https://img.shields.io/badge/Open_Library-API-6C5CE7?style=for-the-badge)](https://openlibrary.org/developers/api)
-[![Vercel Ready](https://img.shields.io/badge/Vercel-SPA_Ready-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
+[![Vercel Live](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://mohsincampusconnect.vercel.app/)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-mohsincampusconnect-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mohsin-FIdai/mohsincampusconnect)
 
-[Features](#-features--live-screenshots) · [Architecture](#-architecture) · [JS & React Concepts](#-javascript--react-concepts) · [Quick Start](#-installation--running-locally) · [Word Report](./CampusConnect_Project_Report.docx)
+[Live Demo (Vercel)](https://mohsincampusconnect.vercel.app/) · [GitHub Repository](https://github.com/Mohsin-FIdai/mohsincampusconnect) · [Features](#-features--live-screenshots) · [Architecture](#-architecture) · [JS & React Concepts](#-javascript--react-concepts) · [Quick Start](#-installation--running-locally) · [Word Report](./CampusConnect_Project_Report.docx)
 
 </div>
 
@@ -199,7 +200,10 @@ npm run dev
 npm run build
 ```
 
-### Vercel Deployment
+### Live Links & Vercel Deployment
+- **Live Application**: [https://mohsincampusconnect.vercel.app/](https://mohsincampusconnect.vercel.app/)
+- **GitHub Repository**: [https://github.com/Mohsin-FIdai/mohsincampusconnect](https://github.com/Mohsin-FIdai/mohsincampusconnect)
+
 The included [`vercel.json`](./vercel.json) configures a catch-all rewrite to `/index.html` so React Router routes work cleanly on browser refresh. When deploying on Vercel, set:
 - **Build Command**: `npm run build`
 - **Output Directory**: `dist`
